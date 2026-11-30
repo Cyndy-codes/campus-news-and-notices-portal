@@ -1,0 +1,109 @@
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: #17365d;
+    text-align: center;
+}
+p{
+    color: #444444;
+    font-size: 16px;
+}
+nav{
+    background-color: #17365d;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+}
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+nav a:hover{
+   color: #ffd700;
+}
+.content-card{
+    background-color: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+
+}
+.content-card h2{
+    color: #17365d;
+}
+footer{
+    background-color: aqua;
+    color:white
+    text-align center;
+    padding: 15px;
+    margin-top: 20px;
+}
+footer p{
+    color: white;
+    margin: 0;
+}
+html{
+    scroll-behavior: smooth;
+}
+@media(max-width:600px){
+    nav a{
+        display:inline-block;
+        margin: 10px;
+        font-size: 14px;
+    }
+    .content-card{
+        margin: 10px;
+        padding: 15px;
+    }
+    h1{
+        font-size: 24px;
+    }
+}
+#admin form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+#admin label{
+    font-weight: bold;
+    color:#17365d;
+
+}
+#admin input,
+#admin select,
+#admin textarea{
+    padding: 12px;
+    border:1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+    width: 100px;
+    box-sizing: border-box;
+}
+#admin textarea{
+    min-height: 120px;
+    resize: vertical;
+
+}
+#admin button{
+    background-color: #17365d;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+#admin button.hover{
+    background-color: #245524;
+}

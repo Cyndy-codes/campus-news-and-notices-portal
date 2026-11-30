@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width,initial-scale=1.0">
+     <title>Campus News and Notices portal</title>
+     <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <nav>
+    <a href="#Home">Home</a>
+    <a href="#news">Campus News</a>
+    <a href="#notices">Notices</a>
+    <a href="#events">Events</a>
+    <a href="#about"> About Us</a>
+</nav>
+
+  <section id="Home" class="content-card">
+  <h1>Campus News and Notices Portal</h1>  
+  <p>Welcome to our Campus information platform.</p>
+  <div class="search-container">
+
+    <input type="text" id="searchInput" placeholder="search news,notices and events...">
+    <button id="clearSearch">Clear Search</button>
+  </div>
+  </section>
+
+  <section id="news" class="content-card">
+  <h2>Latest Campus News</h2>
+  <div id="newsContainer">
+
+  </div>
+  <article class="post">
+    <h3>University Announces New  Academic calender</h3>
+    <p>Students are advised to check on the updated accademic calender for important dates</p>
+    <small>Posted:28 November2026</small>
+  </article>
+  <article class="post">
+  <h3>Campus Technology week</h3>
+  <p>The university will host technology activities to encourage innovation and creativity among students</p>
+  <small>Posted: 28 November 2026</small>
+  </article>
+  </section>
+
+
+  <section id="notices" class="content-card">
+    <h2>Important Notices</h2>
+    <div id="noticesContainer">
+
+    </div>
+  <article class="post">
+    <h3>Examination Registration</h3>
+    <p>Students are reminded to complete their examination registration before the deadline</p>
+    <small>Posted: 28 November 2026</small>
+    </article>
+    <article class="post">
+    <h3>Liblary Operating hours</h3>
+    <p>Students are imformed that the liblary will remain open during the examination period</p>
+    <small>Posted: 28 November 2026</small>
+    </article>
+  </section>
+
+
+  <section id="events" class="content-card">
+  <h2>Upcoming Events</h2>
+  <div id="eventsContainer">
+
+  </div>
+  <article class="post">
+    <h3>Technology Innovation Workshop</h3>
+    <p>Students are invited to participate in a technology workshop focusing on innovation and 
+        digital skills
+    </p>
+    <small>Date: 5 December 2026</small>
+    </article>
+    <article class="post">
+        <h3> Career Development Day</h3>
+        <P>Join other students for carrer guidance ,professional develpoment and networking.</P>
+       <small>Date: 10 December 2026</small>
+    </article>
+    </section>
+
+
+  <section id="about" class="content-card">
+    <h2>About Us</h2>
+    <article class="post">
+        <h3>Who we are</h3>
+        <p>Campus News and notices portal is a platform designed to keep students imformed about
+            important about important campus new, accouncement and events.
+        </p>
+
+    </article>
+    </section>
+
+    <section id="admin" class="content-card">
+    <h2>Admin Dashbord</h2>  
+    <form id="announcementForm">
+      <label for="announcementTitle">Announcement Title</label>
+      <input type="text" id="announcementTitle" placeholder="Enter announcement title" required>
+
+      <label for="announcementCategory">Category</label>
+      <select id="announcementCategory" required>
+        <option value="">Select Category</option>
+        <option value="news">News</option>
+        <option value="notice">Notices</option>
+        <option value="event">Events</option>
+      </select>
+      <label for="announcementContent">AnnouncementDetails</label>
+      <textarea id="announcementContent" placeholder="Write AnnouncementDetails" required></textarea>
+      <button type="submit">Publish Announcement</button>
+    </form>
+    
+    </section>
+<footer>
+    <p>&copy;2026 Campus News and Notices Portal. All rights reserved.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
+
